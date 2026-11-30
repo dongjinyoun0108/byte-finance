@@ -1,0 +1,55 @@
+{
+  "items": [
+    {
+      "id": "n23",
+      "source": "ABC News",
+      "title": "House prices post steepest fall in at least 40 years",
+      "summary": "Australia's biggest downturn in property prices in records dating back to the 1980s has hit, and economists and real estate agents expect further house price falls into next year.",
+      "link": "https://www.abc.net.au/news/2026-12-01/house-prices-fall-biggest-slide-in-40-years/107436194"
+    },
+    {
+      "id": "n1",
+      "source": "Yahoo Finance",
+      "title": "Wall Street is bouncing back from its worst November since 2008, but AI bubble and Fed fears aren't going anywhere",
+      "summary": "November has been a brutal month for investors. Don't lose sight of that in December.",
+      "link": "https://finance.yahoo.com/markets/article/wall-street-is-bouncing-back-from-its-worst-november-since-2008-but-ai-bubble-and-fed-fears-arent-going-anywhere-194220630.html?.tsrc=rss"
+    },
+    {
+      "id": "n34",
+      "source": "Yahoo Finance",
+      "title": "Challenger gets sweetened $5.52 billion bid from Daiichi, grants exclusive access",
+      "summary": "Investing.com -- Australia's Challenger has received a sweetened takeover offer from a unit of Japan's Daiichi Life Group, valuing the investment manager at A$8.31 billion ($5.52 billion), and agreed to grant the insurer exclusive due diligence access after rejecting two earlier proposals.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/challenger-gets-sweetened-5-52-004937172.html?.tsrc=rss"
+    }
+  ],
+  "aus": {
+    "item_id": "n23",
+    "tag": "Property",
+    "headline": "House Prices Fall Hardest In 40 Years",
+    "body": "Australian home values are in their deepest slump since records began in the 1980s.",
+    "why": "Falling prices hit the biggest asset many Australians own.",
+    "figure": null,
+    "figure_label": null,
+    "mood": "worried"
+  },
+  "us": {
+    "item_id": "n1",
+    "tag": "Wall Street",
+    "headline": "Wall Street Bounces Back After Slump",
+    "body": "US shares are recovering after their weakest November since 2008.",
+    "why": "Moves on Wall Street often flow through to Aussie super funds.",
+    "figure": null,
+    "figure_label": null,
+    "mood": "thinking"
+  },
+  "biz": {
+    "item_id": "n34",
+    "tag": "Deals",
+    "headline": "Challenger Gets Sweeter Japanese Bid",
+    "body": "Daiichi Life lifted its takeover offer to A$8.31b and won exclusive due diligence access.",
+    "why": "A big local investment manager could end up in Japanese hands.",
+    "figure": "$8.31b",
+    "figure_label": "Takeover value (A$)",
+    "mood": "shocked"
+  }
+}
