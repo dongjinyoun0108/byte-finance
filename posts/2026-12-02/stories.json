@@ -1,0 +1,61 @@
+{
+  "items": [
+    {
+      "id": "n2",
+      "title": "Nasdaq Rises as Markets Continue to Stabilize",
+      "summary": "U.S. stocks climbed, with chip and crypto-linked stocks leading gains.",
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-d8c80e62?.tsrc=rss",
+      "published": "2026-12-01T19:20:00.000Z",
+      "source": "Yahoo Finance",
+      "region": "us"
+    },
+    {
+      "id": "n19",
+      "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
+      "summary": "About 2,300 jobs will be impacted when vehicle production ends at the Cologne Niehl plant, which produces two electric vehicles for Ford.",
+      "link": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
+      "published": "2026-12-01T15:07:46.000Z",
+      "source": "CNBC",
+      "region": "us"
+    },
+    {
+      "id": "n20",
+      "title": "RBA governor warns of more pain to bring inflation down",
+      "summary": "RBA governor Michelle Bullock says interest rates are already weighing on the economy, but with risks on inflation and unemployment, the central bank must remain \"agile\" and be ready to change course.",
+      "link": "https://www.abc.net.au/news/2026-12-01/interest-rate-hike-or-hold-decision-next-week/107446244",
+      "published": "2026-12-01T09:15:57.000Z",
+      "source": "ABC News",
+      "region": "aus"
+    }
+  ],
+  "aus": {
+    "item_id": "n20",
+    "tag": "Interest rates",
+    "headline": "RBA Chief Warns Of More Pain",
+    "body": "Michelle Bullock said rates already weigh on the economy and the RBA needs to stay agile.",
+    "why": "The RBA says it stands ready to change course on rates if needed.",
+    "figure": null,
+    "figure_label": null,
+    "mood": "worried"
+  },
+  "us": {
+    "item_id": "n2",
+    "tag": "Wall Street",
+    "headline": "Nasdaq Climbs As Chips Lead",
+    "body": "US shares rose, with chipmakers and crypto-linked stocks out in front.",
+    "why": "Wall Street gains often set the tone for the ASX open.",
+    "figure": null,
+    "figure_label": null,
+    "mood": "celebrating"
+  },
+  "biz": {
+    "item_id": "n19",
+    "tag": "Big business",
+    "headline": "Ford To End German Car Output",
+    "body": "Ford will stop making vehicles at its Cologne plant, affecting about 2,300 jobs.",
+    "why": "Shows the cost pressure on carmakers building electric vehicles.",
+    "figure": "$2.2b",
+    "figure_label": "Charges Ford may book",
+    "mood": "shocked"
+  }
+}
