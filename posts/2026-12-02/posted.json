@@ -1,0 +1,24 @@
+{
+ "mediaId": "18114890615580387",
+ "storyId": "18101277515441012",
+ "username": "byte.finance.au",
+ "format": "3:4",
+ "postedAt": "2026-12-01T20:31:01.968Z",
+ "stories": {
+  "aus": {
+   "headline": "RBA Chief Warns Of More Pain",
+   "source": "ABC News",
+   "link": "https://www.abc.net.au/news/2026-12-01/interest-rate-hike-or-hold-decision-next-week/107446244"
+  },
+  "us": {
+   "headline": "Nasdaq Climbs As Chips Lead",
+   "source": "Yahoo Finance",
+   "link": "https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-d8c80e62?.tsrc=rss"
+  },
+  "biz": {
+   "headline": "Ford To End German Car Output",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html"
+  }
+ }
+}
