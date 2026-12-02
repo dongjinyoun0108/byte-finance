@@ -1,0 +1,24 @@
+{
+ "mediaId": "18128951017925843",
+ "storyId": "18151837093601263",
+ "username": "byte.finance.au",
+ "format": "3:4",
+ "postedAt": "2026-12-02T20:30:57.331Z",
+ "stories": {
+  "aus": {
+   "headline": "Growth Slows To 1.9%",
+   "source": "ABC News",
+   "link": "https://www.abc.net.au/news/2026-12-02/gdp-q3-economic-growth/107450724"
+  },
+  "us": {
+   "headline": "Amazon Takes On Microsoft",
+   "source": "Yahoo Finance",
+   "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-under-fresh-pressure-191547394.html?.tsrc=rss"
+  },
+  "biz": {
+   "headline": "Santos Hits 12-Year High",
+   "source": "Yahoo Finance",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/santos-shares-surge-12-high-010052499.html?.tsrc=rss"
+  }
+ }
+}
