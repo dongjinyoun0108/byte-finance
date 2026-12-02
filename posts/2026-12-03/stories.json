@@ -1,0 +1,61 @@
+{
+  "items": [
+    {
+      "id": "n33",
+      "title": "Economy 'feisty' in the face of five interest rate hikes",
+      "summary": "GDP growth slows to 1.9 per cent in the third quarter, coming in weaker than expected.",
+      "link": "https://www.abc.net.au/news/2026-12-02/gdp-q3-economic-growth/107450724",
+      "published": "2026-12-02T00:39:17.000Z",
+      "source": "ABC News",
+      "region": "aus"
+    },
+    {
+      "id": "n8",
+      "title": "Microsoft (MSFT) Is Under Fresh Pressure In AI Office Software",
+      "summary": "Amazon launched its AI-powered Quick office suite, directly targeting Microsoft (NasdaqGS:MSFT) in cloud-based productivity tools. Quick introduces new word processing and spreadsheet apps that compete with Microsoft 365 products used across global enterprises. Amazon also plans to sell its own AI chips alongside Quick, putting fresh pressure on Microsoft Azure in cloud infrastructure. Amazon's Quick office suite push against Microsoft is a key development to weigh alongside the rest of our...",
+      "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-under-fresh-pressure-191547394.html?.tsrc=rss",
+      "published": "2026-12-02T19:15:47.000Z",
+      "source": "Yahoo Finance",
+      "region": "us"
+    },
+    {
+      "id": "n31",
+      "title": "Santos shares surge to 12-year high as MidOcean emerges as major shareholder",
+      "summary": "Investing.com -- Santos (ASX:STO) shares surged to a 12-year high on Tuesday after U.S. LNG investor MidOcean Energy built a substantial economic interest in the Australian oil and gas producer, becoming one of its largest investors.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/santos-shares-surge-12-high-010052499.html?.tsrc=rss",
+      "published": "2026-12-02T01:00:52.000Z",
+      "source": "Yahoo Finance",
+      "region": "aus"
+    }
+  ],
+  "aus": {
+    "item_id": "n33",
+    "tag": "Economy",
+    "headline": "Growth Slows To 1.9%",
+    "body": "Economic growth eased to 1.9% in the third quarter, weaker than expected.",
+    "why": "The economy is cooling but holding up after five rate hikes.",
+    "figure": "1.9%",
+    "figure_label": "GDP growth, third quarter",
+    "mood": "thinking"
+  },
+  "us": {
+    "item_id": "n8",
+    "tag": "Tech",
+    "headline": "Amazon Takes On Microsoft",
+    "body": "Amazon launched an AI office suite called Quick to rival Microsoft 365 apps.",
+    "why": "Office tools used by businesses worldwide now face a new rival.",
+    "figure": null,
+    "figure_label": null,
+    "mood": "shocked"
+  },
+  "biz": {
+    "item_id": "n31",
+    "tag": "Big business",
+    "headline": "Santos Hits 12-Year High",
+    "body": "Santos shares jumped after US LNG investor MidOcean Energy took a big stake.",
+    "why": "A US investor is now one of the biggest owners of a local energy giant.",
+    "figure": null,
+    "figure_label": null,
+    "mood": "celebrating"
+  }
+}
