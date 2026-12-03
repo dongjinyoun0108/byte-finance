@@ -1,0 +1,24 @@
+{
+ "mediaId": "17929454424201542",
+ "storyId": null,
+ "username": "byte.finance.au",
+ "format": "3:4",
+ "postedAt": "2026-12-03T20:30:52.054Z",
+ "stories": {
+  "aus": {
+   "headline": "ASX Logs Six Straight Gains",
+   "source": "Yahoo Finance",
+   "link": "https://www.news.com.au/finance/markets/australian-markets/asx-200-clinches-sixth-straight-gain-as-mining-giants-and-big-four-banks-rally/news-story/717a4f869b3850684e8b7b8a9810232e?.tsrc=rss"
+  },
+  "us": {
+   "headline": "Nvidia Boss Grilled By Senate",
+   "source": "Yahoo Finance",
+   "link": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-faces-bruising-questions-in-chip-smuggling-testimony-191900277.html?.tsrc=rss"
+  },
+  "biz": {
+   "headline": "BHP Backs Big Copper Bet",
+   "source": "Yahoo Finance",
+   "link": "https://www.proactiveinvestors.com/companies/news/1102880/bhp-approves-4-3bn-investment-in-argentina-copper-gold-project-targeting-2030-production-1102880.html?.tsrc=rss"
+  }
+ }
+}
