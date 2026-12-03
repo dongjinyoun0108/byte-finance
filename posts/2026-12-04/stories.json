@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "id": "n35",
+   "source": "Yahoo Finance",
+   "title": "ASX notches best run in 3 years",
+   "summary": "The Australian sharemarket has locked in its sixth straight gain – its best winning run since December 2023 – powered by surging bank stocks and stronger commodity prices.",
+   "link": "https://www.news.com.au/finance/markets/australian-markets/asx-200-clinches-sixth-straight-gain-as-mining-giants-and-big-four-banks-rally/news-story/717a4f869b3850684e8b7b8a9810232e?.tsrc=rss"
+  },
+  {
+   "id": "n4",
+   "source": "Yahoo Finance",
+   "title": "Nvidia CEO Jensen Huang faces bruising questions in chip smuggling testimony",
+   "summary": "Nvidia CEO Jensen Huang faced sharp questions from members of the Senate Banking Committee Thursday.",
+   "link": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-faces-bruising-questions-in-chip-smuggling-testimony-191900277.html?.tsrc=rss"
+  },
+  {
+   "id": "n31",
+   "source": "Yahoo Finance",
+   "title": "BHP approves $4.3bn investment in Argentina copper-gold project targeting 2030 production",
+   "summary": "BHP Group Ltd (LSE:BHP, ASX:BHP), the global mining giant, has approved a US$4.3 billion investment in the first stage of its Vicuña copper-gold project in Argentina, paving the way for production to begin in the second half of 2030. The investment represents BHP's 50% share of the US$8.7...",
+   "link": "https://www.proactiveinvestors.com/companies/news/1102880/bhp-approves-4-3bn-investment-in-argentina-copper-gold-project-targeting-2030-production-1102880.html?.tsrc=rss"
+  }
+ ],
+ "aus": {
+  "item_id": "n35",
+  "tag": "ASX",
+  "headline": "ASX Logs Six Straight Gains",
+  "body": "The ASX rose for a sixth day in a row, lifted by big bank shares and firmer commodities.",
+  "why": "It is the market's longest winning streak since December 2023.",
+  "figure": null,
+  "figure_label": null,
+  "mood": "celebrating"
+ },
+ "us": {
+  "item_id": "n4",
+  "tag": "Tech",
+  "headline": "Nvidia Boss Grilled By Senate",
+  "body": "Nvidia CEO Jensen Huang fielded tough questions from US senators on Thursday.",
+  "why": "The hearing centred on chip smuggling claims against the AI chip giant.",
+  "figure": null,
+  "figure_label": null,
+  "mood": "shocked"
+ },
+ "biz": {
+  "item_id": "n31",
+  "tag": "Mining",
+  "headline": "BHP Backs Big Copper Bet",
+  "body": "BHP signed off on US$4.3b for its stake in a big copper and gold mine in Argentina.",
+  "why": "The ASX heavyweight expects first output from the mine in late 2030.",
+  "figure": "$4.3b",
+  "figure_label": "BHP's 50% share, US dollars",
+  "mood": "thinking"
+ }
+}
