@@ -1,0 +1,55 @@
+{
+  "items": [
+    {
+      "id": "n33",
+      "source": "Yahoo Finance",
+      "title": "ASX Midday Sector Update: Miners Gain, Consumer Staples Slide",
+      "summary": "Materials stocks led gainers in midday trading Friday with a rise of 1.4% as the price of copper con",
+      "link": "https://au.finance.yahoo.com/news/asx-midday-sector-miners-gain-014548209.html?.tsrc=rss"
+    },
+    {
+      "id": "n3",
+      "source": "Yahoo Finance",
+      "title": "Stock Market Today: OpenAI Report Slams Nasdaq, AI Stocks; Biotech Name Tumbles (Live Coverage)",
+      "summary": "The Dow slipped and the Nasdaq dived as AI stocks sold off on OpenAI and Nvidia reports. Employment unexpectedly fell in November.",
+      "link": "https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-openai.html?.tsrc=rss"
+    },
+    {
+      "id": "n28",
+      "source": "ABC News",
+      "title": "Woolworths data breach has the potential to be largest in Australian history",
+      "summary": "Woolworths Group has announced that its database of 14 million customers has been breached by cyber criminals.",
+      "link": "https://www.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078"
+    }
+  ],
+  "aus": {
+    "item_id": "n33",
+    "tag": "ASX",
+    "headline": "Miners Lead ASX Gains",
+    "body": "Materials stocks rose 1.4% in midday ASX trade on Friday, topping the sector gainers.",
+    "why": "Miners are a big part of the ASX and many super funds.",
+    "figure": "+1.4%",
+    "figure_label": "Materials sector at midday",
+    "mood": "celebrating"
+  },
+  "us": {
+    "item_id": "n3",
+    "tag": "Wall Street",
+    "headline": "AI Selloff Hits Nasdaq",
+    "body": "The Nasdaq fell hard and the Dow dipped as AI shares slid on OpenAI and Nvidia reports.",
+    "why": "Big Wall Street moves often set the tone for the ASX.",
+    "figure": null,
+    "figure_label": null,
+    "mood": "worried"
+  },
+  "biz": {
+    "item_id": "n28",
+    "tag": "Retail",
+    "headline": "Woolworths Database Breached",
+    "body": "Cyber criminals broke into a Woolworths database holding 14 million customers.",
+    "why": "Woolworths is one of the biggest supermarket chains in Australia.",
+    "figure": "14m",
+    "figure_label": "Customers in breached database",
+    "mood": "shocked"
+  }
+}
