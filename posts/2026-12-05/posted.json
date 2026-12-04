@@ -1,0 +1,24 @@
+{
+ "mediaId": "18090199124707226",
+ "storyId": "18134645125694532",
+ "username": "byte.finance.au",
+ "format": "3:4",
+ "postedAt": "2026-12-04T20:31:01.213Z",
+ "stories": {
+  "aus": {
+   "headline": "Miners Lead ASX Gains",
+   "source": "Yahoo Finance",
+   "link": "https://au.finance.yahoo.com/news/asx-midday-sector-miners-gain-014548209.html?.tsrc=rss"
+  },
+  "us": {
+   "headline": "AI Selloff Hits Nasdaq",
+   "source": "Yahoo Finance",
+   "link": "https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-openai.html?.tsrc=rss"
+  },
+  "biz": {
+   "headline": "Woolworths Database Breached",
+   "source": "ABC News",
+   "link": "https://www.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078"
+  }
+ }
+}
