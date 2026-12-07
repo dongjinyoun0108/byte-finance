@@ -1,0 +1,61 @@
+{
+  "items": [
+    {
+      "id": "n28",
+      "title": "More jobs to go and households to rein in spending in 2027, Treasury says",
+      "summary": "Treasury expects the unemployment rate will reach 5.25 per cent next financial year, equivalent to more than 100,000 job losses.",
+      "link": "https://www.abc.net.au/news/2026-12-07/treasury-forecasts-high-unemployment-and-weaker-households/107470994",
+      "published": "2026-12-07T06:00:11.000Z",
+      "source": "ABC News",
+      "region": "aus"
+    },
+    {
+      "id": "n4",
+      "title": "Nvidia stock sinks as a troubling new development rattles Wall Street",
+      "summary": "Delayed financial disclosure adds to investor uncertainty surrounding the semiconductor giant.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-sinks-troubling-development-191316917.html?.tsrc=rss",
+      "published": "2026-12-07T19:13:16.000Z",
+      "source": "Yahoo Finance",
+      "region": "us"
+    },
+    {
+      "id": "n19",
+      "title": "New York Times to acquire film review platform Letterboxd",
+      "summary": "The New York Times Co. announced it will acquire the film-focused social platform Letterboxd for $330 million in a deal set to close in early 2027.",
+      "link": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
+      "published": "2026-12-07T17:15:51.000Z",
+      "source": "CNBC",
+      "region": "us"
+    }
+  ],
+  "aus": {
+    "item_id": "n28",
+    "tag": "Jobs",
+    "headline": "Treasury Sees Jobless Rate At 5.25%",
+    "body": "Treasury expects joblessness to hit 5.25% next financial year, or over 100,000 lost jobs.",
+    "why": "Households are also expected to cut back their spending in 2027.",
+    "figure": "5.25%",
+    "figure_label": "Jobless rate, next fin. year",
+    "mood": "worried"
+  },
+  "us": {
+    "item_id": "n4",
+    "tag": "Tech",
+    "headline": "Nvidia Shares Sink Over Late Filing",
+    "body": "Nvidia stock fell after the chip giant held back a financial disclosure.",
+    "why": "Wall Street jitters often set the tone for the ASX.",
+    "figure": null,
+    "figure_label": null,
+    "mood": "shocked"
+  },
+  "biz": {
+    "item_id": "n19",
+    "tag": "Deals",
+    "headline": "NYT Lands Letterboxd Deal",
+    "body": "The New York Times Co. is acquiring film app Letterboxd, due to close in early 2027.",
+    "why": "Aussie film fans who log movies on Letterboxd are getting a new owner.",
+    "figure": "$330m",
+    "figure_label": "Deal price",
+    "mood": "newspaper"
+  }
+}
