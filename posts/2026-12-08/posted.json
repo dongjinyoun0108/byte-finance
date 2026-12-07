@@ -1,0 +1,24 @@
+{
+ "mediaId": "18113446154194592",
+ "storyId": "18111364814121435",
+ "username": "byte.finance.au",
+ "format": "3:4",
+ "postedAt": "2026-12-07T20:30:51.773Z",
+ "stories": {
+  "aus": {
+   "headline": "Treasury Sees Jobless Rate At 5.25%",
+   "source": "ABC News",
+   "link": "https://www.abc.net.au/news/2026-12-07/treasury-forecasts-high-unemployment-and-weaker-households/107470994"
+  },
+  "us": {
+   "headline": "Nvidia Shares Sink Over Late Filing",
+   "source": "Yahoo Finance",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-sinks-troubling-development-191316917.html?.tsrc=rss"
+  },
+  "biz": {
+   "headline": "NYT Lands Letterboxd Deal",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html"
+  }
+ }
+}
