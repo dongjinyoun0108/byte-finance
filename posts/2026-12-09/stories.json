@@ -1,0 +1,61 @@
+{
+  "items": [
+    {
+      "id": "n32",
+      "title": "Statement by the Monetary Policy Board: Monetary Policy Decision",
+      "summary": "At its meeting today, the Board decided to leave the cash rate target unchanged at 4.85 per cent.",
+      "link": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+      "published": "2026-12-08T04:30:00.000Z",
+      "source": "RBA",
+      "region": "aus"
+    },
+    {
+      "id": "n10",
+      "title": "China Chip-Smuggling Indictments Weigh On Nvidia Stock",
+      "summary": "Nvidia stock fell after the U.S. charged three people with conspiring to divert Nvidia AI processors to China in violation of U.S. export control laws.",
+      "link": "https://finance.yahoo.com/m/d4e50bad-a9a1-3017-ba57-0ce446ef5b59/china-chip-smuggling.html?.tsrc=rss",
+      "published": "2026-12-08T19:01:10.000Z",
+      "source": "Yahoo Finance",
+      "region": "us"
+    },
+    {
+      "id": "n31",
+      "title": "Woolworths shuts online shopping, rewards services after further cyber incident",
+      "summary": "Investing.com -- Woolworths Group has temporarily suspended online shopping and loyalty services across several of its retail businesses after identifying potential further unauthorised activity by cyber criminals, days after confirming a major breach of its customer database.",
+      "link": "https://finance.yahoo.com/technology/ai/articles/woolworths-shuts-online-shopping-rewards-050141057.html?.tsrc=rss",
+      "published": "2026-12-08T05:01:41.000Z",
+      "source": "Yahoo Finance",
+      "region": "aus"
+    }
+  ],
+  "aus": {
+    "item_id": "n32",
+    "tag": "Interest rates",
+    "headline": "RBA Keeps Cash Rate On Hold",
+    "body": "The Reserve Bank board left the cash rate target where it was at its meeting today.",
+    "why": "Mortgage repayments stay put for now for Aussie borrowers.",
+    "figure": "4.85%",
+    "figure_label": "Cash rate, unchanged",
+    "mood": "thinking"
+  },
+  "us": {
+    "item_id": "n10",
+    "tag": "Tech",
+    "headline": "Nvidia Hit By Smuggling Case",
+    "body": "US prosecutors charged three people over a plot to send Nvidia AI chips to China.",
+    "why": "Nvidia is a heavyweight in many Aussie super funds' global shares.",
+    "figure": null,
+    "figure_label": null,
+    "mood": "shocked"
+  },
+  "biz": {
+    "item_id": "n31",
+    "tag": "Retail",
+    "headline": "Woolies Shuts Online Shopping",
+    "body": "Woolworths paused online orders and rewards after more suspected cyber activity.",
+    "why": "Millions of Aussie shoppers use its delivery and rewards services.",
+    "figure": null,
+    "figure_label": null,
+    "mood": "worried"
+  }
+}
