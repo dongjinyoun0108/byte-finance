@@ -1,0 +1,24 @@
+{
+ "mediaId": "18661192246038104",
+ "storyId": "18132609335313747",
+ "username": "byte.finance.au",
+ "format": "3:4",
+ "postedAt": "2026-12-08T20:30:46.228Z",
+ "stories": {
+  "aus": {
+   "headline": "RBA Keeps Cash Rate On Hold",
+   "source": "RBA",
+   "link": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
+  },
+  "us": {
+   "headline": "Nvidia Hit By Smuggling Case",
+   "source": "Yahoo Finance",
+   "link": "https://finance.yahoo.com/m/d4e50bad-a9a1-3017-ba57-0ce446ef5b59/china-chip-smuggling.html?.tsrc=rss"
+  },
+  "biz": {
+   "headline": "Woolies Shuts Online Shopping",
+   "source": "Yahoo Finance",
+   "link": "https://finance.yahoo.com/technology/ai/articles/woolworths-shuts-online-shopping-rewards-050141057.html?.tsrc=rss"
+  }
+ }
+}
