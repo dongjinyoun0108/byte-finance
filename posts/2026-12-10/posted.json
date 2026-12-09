@@ -1,0 +1,24 @@
+{
+ "mediaId": "18085872143369367",
+ "storyId": "18150011485598606",
+ "username": "byte.finance.au",
+ "format": "3:4",
+ "postedAt": "2026-12-09T20:30:40.973Z",
+ "stories": {
+  "aus": {
+   "headline": "Sugar Mill Gets $9m Lifeline",
+   "source": "ABC News",
+   "link": "https://www.abc.net.au/news/2026-12-10/qld-government-loan-secured-for-isis-central-sugar-mill/107475436"
+  },
+  "us": {
+   "headline": "Fed Hikes, Flags Two More",
+   "source": "Yahoo Finance",
+   "link": "https://www.ibtimes.com/fed-raises-rates-signals-two-more-hikes-next-year-3810708?.tsrc=rss"
+  },
+  "biz": {
+   "headline": "Cyber Attack Took Down NAB",
+   "source": "ABC News",
+   "link": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196"
+  }
+ }
+}
