@@ -1,0 +1,55 @@
+{
+  "items": [
+    {
+      "id": "n4",
+      "source": "ABC News",
+      "title": "$9m bailout for Australia's last grower-owned sugar mill",
+      "summary": "Isis Central Sugar Mill has secured a three-year loan from the Queensland government to remain operational.",
+      "link": "https://www.abc.net.au/news/2026-12-10/qld-government-loan-secured-for-isis-central-sugar-mill/107475436"
+    },
+    {
+      "id": "n6",
+      "source": "Yahoo Finance",
+      "title": "The Fed Signaled Two More Rate Hikes Next Year After the Latest Increase. Stocks Are Falling.",
+      "summary": "Wednesday's vote was unanimous and takes the range for the federal funds rate to 4%-4.25%.",
+      "link": "https://www.ibtimes.com/fed-raises-rates-signals-two-more-hikes-next-year-3810708?.tsrc=rss"
+    },
+    {
+      "id": "n34",
+      "source": "ABC News",
+      "title": "Cyber attack behind NAB online banking outage",
+      "summary": "A distributed denial-of-service attack caused NAB's online banking outage, while two other big four banks successfully headed off similar attacks, the ABC understands.",
+      "link": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196"
+    }
+  ],
+  "aus": {
+    "item_id": "n4",
+    "tag": "Economy",
+    "headline": "Sugar Mill Gets $9m Lifeline",
+    "body": "Queensland is lending Isis Central Sugar Mill $9m over three years to keep it running.",
+    "why": "It is the last sugar mill in Australia still owned by its growers.",
+    "figure": "$9m",
+    "figure_label": "Three-year state loan",
+    "mood": "umbrella"
+  },
+  "us": {
+    "item_id": "n6",
+    "tag": "Fed",
+    "headline": "Fed Hikes, Flags Two More",
+    "body": "The Fed lifted rates in a unanimous vote and flagged two more hikes; US stocks fell.",
+    "why": "US rate moves can sway the Aussie dollar and global markets.",
+    "figure": "4.25%",
+    "figure_label": "Top of new Fed funds range",
+    "mood": "worried"
+  },
+  "biz": {
+    "item_id": "n34",
+    "tag": "Banks",
+    "headline": "Cyber Attack Took Down NAB",
+    "body": "A denial-of-service attack knocked out NAB online banking, the ABC understands.",
+    "why": "Two other big four banks fended off similar attacks.",
+    "figure": null,
+    "figure_label": null,
+    "mood": "shocked"
+  }
+}
