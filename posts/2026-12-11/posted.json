@@ -1,0 +1,24 @@
+{
+ "mediaId": "18178060870393297",
+ "storyId": "18041992259656901",
+ "username": "byte.finance.au",
+ "format": "3:4",
+ "postedAt": "2026-12-10T20:30:59.188Z",
+ "stories": {
+  "aus": {
+   "headline": "$13b Spending Cuts, Mostly Later",
+   "source": "ABC News",
+   "link": "https://www.abc.net.au/news/2026-12-10/myefo-update-to-confirm-net-savings/107486114"
+  },
+  "us": {
+   "headline": "Nvidia Sinks Another 5%",
+   "source": "Yahoo Finance",
+   "link": "https://247wallst.com/investing/2026/12/10/nvidia-falls-5-and-is-down-30-in-a-month-as-bloomberg-says-nscales-cash-crunch-is-hitting-market-sentiment/?.tsrc=rss"
+  },
+  "biz": {
+   "headline": "Bunnings Hit By Cyber Attack",
+   "source": "Yahoo Finance",
+   "link": "https://au.finance.yahoo.com/news/bunnings-reveals-cyber-attack-to-asx-in-latest-aussie-company-targeted-remain-alert-084821768.html?.tsrc=rss"
+  }
+ }
+}
