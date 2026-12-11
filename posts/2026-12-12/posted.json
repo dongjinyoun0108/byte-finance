@@ -1,0 +1,24 @@
+{
+ "mediaId": "18130645742301994",
+ "storyId": "18096445754296908",
+ "username": "byte.finance.au",
+ "format": "3:4",
+ "postedAt": "2026-12-11T20:31:03.841Z",
+ "stories": {
+  "aus": {
+   "headline": "ASX Slides On Budget Gloom",
+   "source": "Yahoo Finance",
+   "link": "https://finance.yahoo.com/economy/articles/australian-shares-fall-weak-economic-025834781.html?.tsrc=rss"
+  },
+  "us": {
+   "headline": "Nasdaq Bounces Back",
+   "source": "Yahoo Finance",
+   "link": "https://finance.yahoo.com/m/a26165e1-cc34-38e9-b6f2-cf2bfe478853/stock-market-today%3A-nasdaq.html?.tsrc=rss"
+  },
+  "biz": {
+   "headline": "Bunnings Hit By Cyber Breach",
+   "source": "Yahoo Finance",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/wesfarmers-shares-fall-disclosing-cyber-042526480.html?.tsrc=rss"
+  }
+ }
+}
