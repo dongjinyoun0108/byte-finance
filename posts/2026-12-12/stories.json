@@ -1,0 +1,55 @@
+{
+  "items": [
+    {
+      "id": "n15",
+      "source": "Yahoo Finance",
+      "title": "Stock Market Today: Nasdaq Jumps After Sell-Off; Cisco Leads Dow, Alkermes Approaches Entry (Live Coverage)",
+      "summary": "The tech-heavy Nasdaq composite turns higher Friday. Oil prices plunge. Anthropic stock rises.",
+      "link": "https://finance.yahoo.com/m/a26165e1-cc34-38e9-b6f2-cf2bfe478853/stock-market-today%3A-nasdaq.html?.tsrc=rss"
+    },
+    {
+      "id": "n24",
+      "source": "Yahoo Finance",
+      "title": "Wesfarmers shares fall after disclosing cyber incident at Bunnings",
+      "summary": "Investing.com-- Shares in Wesfarmers (ASX:WES) fell on Friday after the Australian conglomerate disclosed a cybersecurity incident at its Bunnings hardware retail chain, with initial investigations indicating that about 70,000 customer and supplier records had been accessed.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/wesfarmers-shares-fall-disclosing-cyber-042526480.html?.tsrc=rss"
+    },
+    {
+      "id": "n28",
+      "source": "Yahoo Finance",
+      "title": "Australian shares fall on weak economic outlook, cybersecurity jitters",
+      "summary": "Investing.com-- Australian shares tumbled on Friday after the government’s mid-year budget update raised its unemployment and inflation forecasts and trimmed its growth outlook, adding to losses driven by a global selloff in technology stocks.",
+      "link": "https://finance.yahoo.com/economy/articles/australian-shares-fall-weak-economic-025834781.html?.tsrc=rss"
+    }
+  ],
+  "aus": {
+    "item_id": "n28",
+    "tag": "ASX",
+    "headline": "ASX Slides On Budget Gloom",
+    "body": "Shares tumbled after the budget update raised its jobless and inflation outlook.",
+    "why": "The government now expects higher unemployment and prices.",
+    "figure": null,
+    "figure_label": null,
+    "mood": "worried"
+  },
+  "us": {
+    "item_id": "n15",
+    "tag": "Wall Street",
+    "headline": "Nasdaq Bounces Back",
+    "body": "The Nasdaq turned higher on Friday after a sell-off, while oil prices plunged.",
+    "why": "Wall Street moves often set the tone for Aussie shares.",
+    "figure": null,
+    "figure_label": null,
+    "mood": "celebrating"
+  },
+  "biz": {
+    "item_id": "n24",
+    "tag": "Retail",
+    "headline": "Bunnings Hit By Cyber Breach",
+    "body": "Wesfarmers shares fell after a cyber incident at Bunnings hit about 70,000 records.",
+    "why": "Customer and supplier data at a household-name retailer was accessed.",
+    "figure": "70,000",
+    "figure_label": "Records accessed",
+    "mood": "shocked"
+  }
+}
