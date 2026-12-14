@@ -1,0 +1,24 @@
+{
+ "mediaId": "17876303667645263",
+ "storyId": "18104198147658178",
+ "username": "byte.finance.au",
+ "format": "3:4",
+ "postedAt": "2026-12-14T20:30:51.245Z",
+ "stories": {
+  "aus": {
+   "headline": "Simpler Rules For New Homes",
+   "source": "ABC News",
+   "link": "https://www.abc.net.au/news/2026-12-15/laundries-ramps-on-chopping-block-as-labor-pursues-cheap-homes/107498578"
+  },
+  "us": {
+   "headline": "AI Chip Loans Reach $232b",
+   "source": "Yahoo Finance",
+   "link": "http://videos.coindesk.com/previews/aiNfgwXq?.tsrc=rss"
+  },
+  "biz": {
+   "headline": "Woolworths Flags $180m Cyber Hit",
+   "source": "Yahoo Finance",
+   "link": "https://au.finance.yahoo.com/news/australian-shares-close-flat-woolworths-054029816.html?.tsrc=rss"
+  }
+ }
+}
