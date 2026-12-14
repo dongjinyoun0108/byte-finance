@@ -1,0 +1,61 @@
+{
+  "items": [
+    {
+      "id": "n17",
+      "title": "Laundries, accessibility ramps to go in pursuit of cheaper home builds",
+      "summary": "The government has released an options paper on ways to simplify the building code, saying the current rules are too complex and costly.",
+      "link": "https://www.abc.net.au/news/2026-12-15/laundries-ramps-on-chopping-block-as-labor-pursues-cheap-homes/107498578",
+      "published": "2026-12-14T18:00:00.000Z",
+      "source": "ABC News",
+      "region": "aus"
+    },
+    {
+      "id": "n2",
+      "title": "AI Chip Loans Hit $232 Billion",
+      "summary": "Loans backed by AI chips have reached $232 billion, with nearly all of it raised this year. SpaceX closed a $44 billion deal to lease Nvidia processors and Broadcom helped raise $98 billion for chips leased to Anthropic. CoinDesk's Uyen Truong hosts \"CoinDesk Daily.\"",
+      "link": "http://videos.coindesk.com/previews/aiNfgwXq?.tsrc=rss",
+      "published": "2026-12-14T19:27:45.000Z",
+      "source": "Yahoo Finance",
+      "region": "us"
+    },
+    {
+      "id": "n26",
+      "title": "Australian Shares Close Flat; Woolworths Group Flags AU$180 Million Sales Hit From Cyberattacks",
+      "summary": "Australian shares closed flat on Monday as investors remained on the sidelines amid continuing marke",
+      "link": "https://au.finance.yahoo.com/news/australian-shares-close-flat-woolworths-054029816.html?.tsrc=rss",
+      "published": "2026-12-14T05:40:29.000Z",
+      "source": "Yahoo Finance",
+      "region": "aus"
+    }
+  ],
+  "aus": {
+    "item_id": "n17",
+    "tag": "Property",
+    "headline": "Simpler Rules For New Homes",
+    "body": "A government options paper floats dropping laundries and ramps from building rules.",
+    "why": "The aim is to make new homes cheaper to build.",
+    "figure": null,
+    "figure_label": null,
+    "mood": "thinking"
+  },
+  "us": {
+    "item_id": "n2",
+    "tag": "Tech",
+    "headline": "AI Chip Loans Reach $232b",
+    "body": "Borrowing secured against AI processors totals $232 billion, mostly taken on lately.",
+    "why": "The global AI build-out is leaning heavily on borrowed money.",
+    "figure": "$232b",
+    "figure_label": "Loans backed by AI chips",
+    "mood": "shocked"
+  },
+  "biz": {
+    "item_id": "n26",
+    "tag": "Retail",
+    "headline": "Woolworths Flags $180m Cyber Hit",
+    "body": "Woolworths puts the sales hit from cyberattacks at A$180 million.",
+    "why": "Shows the real cost of the hack on a major Aussie retailer.",
+    "figure": "$180m",
+    "figure_label": "Sales hit from cyberattacks",
+    "mood": "worried"
+  }
+}
