@@ -1,0 +1,24 @@
+{
+ "mediaId": "18475606414142981",
+ "storyId": "18121655309612004",
+ "username": "byte.finance.au",
+ "format": "3:4",
+ "postedAt": "2026-12-15T20:31:00.311Z",
+ "stories": {
+  "aus": {
+   "headline": "Housing Loses $500 Billion",
+   "source": "ABC News",
+   "link": "https://www.abc.net.au/news/2026-12-16/australian-housing-market-loses-500-billion-dollars-value-2026/107501826"
+  },
+  "us": {
+   "headline": "Nvidia Drops On China Chip Halt",
+   "source": "Yahoo Finance",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stocks-fall-2-69-185540339.html?.tsrc=rss"
+  },
+  "biz": {
+   "headline": "Macquarie Tech Lands $709m Deal",
+   "source": "Yahoo Finance",
+   "link": "https://finance.yahoo.com/technology/ai/articles/macquarie-tech-signs-709-mln-035746642.html?.tsrc=rss"
+  }
+ }
+}
