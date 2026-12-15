@@ -1,0 +1,55 @@
+{
+  "items": [
+    {
+      "id": "n25",
+      "source": "ABC News",
+      "title": "Australia's housing market takes $500 billion hit as prices tumble",
+      "summary": "The total value of residential real estate fell from $12.2 trillion to $11.7 trillion in the year to November, according to Cotality data.",
+      "link": "https://www.abc.net.au/news/2026-12-16/australian-housing-market-loses-500-billion-dollars-value-2026/107501826"
+    },
+    {
+      "id": "n18",
+      "source": "Yahoo Finance",
+      "title": "Nvidia Stocks Fall 2.69% After Reuters Reports Halt to China-Compliant AI Chip Shipments",
+      "summary": "The company has not commented, and its own outlook already assumed no data center compute revenue from China.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stocks-fall-2-69-185540339.html?.tsrc=rss"
+    },
+    {
+      "id": "n29",
+      "source": "Yahoo Finance",
+      "title": "Macquarie Tech signs $709 mln data center contract with Anthropic",
+      "summary": "Investing.com-- Macquarie Technology said on Tuesday it signed a 15-year data center contract with artificial intelligence lab Anthropic, sending its shares up sharply.",
+      "link": "https://finance.yahoo.com/technology/ai/articles/macquarie-tech-signs-709-mln-035746642.html?.tsrc=rss"
+    }
+  ],
+  "aus": {
+    "item_id": "n25",
+    "tag": "Property",
+    "headline": "Housing Loses $500 Billion",
+    "body": "Australian homes shed $500b in total value over the year to November, Cotality says.",
+    "why": "Falling home values dent the wealth of millions of Aussie owners.",
+    "figure": "-$500b",
+    "figure_label": "Home value lost in a year",
+    "mood": "worried"
+  },
+  "us": {
+    "item_id": "n18",
+    "tag": "Tech",
+    "headline": "Nvidia Drops On China Chip Halt",
+    "body": "Nvidia shares fell 2.69% on a Reuters report it paused some AI chip sales to China.",
+    "why": "Nvidia is one of the biggest stocks moving global markets.",
+    "figure": "-2.69%",
+    "figure_label": "Nvidia share price move",
+    "mood": "shocked"
+  },
+  "biz": {
+    "item_id": "n29",
+    "tag": "Deals",
+    "headline": "Macquarie Tech Lands $709m Deal",
+    "body": "Macquarie Technology signed a 15-year data centre deal with AI lab Anthropic.",
+    "why": "A local firm wins a major long-term AI contract, lifting its shares.",
+    "figure": "$709m",
+    "figure_label": "15-year data centre contract",
+    "mood": "celebrating"
+  }
+}
