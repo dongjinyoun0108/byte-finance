@@ -1,0 +1,24 @@
+{
+ "mediaId": "18160330993524165",
+ "storyId": "17943873984406364",
+ "username": "byte.finance.au",
+ "format": "3:4",
+ "postedAt": "2026-12-16T20:30:53.400Z",
+ "stories": {
+  "aus": {
+   "headline": "Recession Fear Wipes $35b Off ASX",
+   "source": "Yahoo Finance",
+   "link": "https://www.news.com.au/finance/markets/australian-markets/asx-sheds-35bn-as-recession-warnings-and-wall-street-losses-hammer-australian-shares/news-story/97bb8cd19a0a962ce15b8246fa73ca1f?.tsrc=rss"
+  },
+  "us": {
+   "headline": "Chip Stocks Jump 5.44%",
+   "source": "Yahoo Finance",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/wednesday-rally-trims-weekly-losses-192800831.html?.tsrc=rss"
+  },
+  "biz": {
+   "headline": "US Firm Takes Control Of Santos",
+   "source": "ABC News",
+   "link": "https://www.abc.net.au/news/2026-12-17/domestic-gas-fear-amid-santos-takeover-speculation/107498218"
+  }
+ }
+}
