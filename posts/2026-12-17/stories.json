@@ -1,0 +1,55 @@
+{
+  "items": [
+    {
+      "id": "n28",
+      "source": "Yahoo Finance",
+      "title": "Recession fears wipe $35bn from Aussie shares",
+      "summary": "Fears of a “mild” recession and weakness from Wall Street have wiped $35bn from Australian investors in a fourth consecutive day of losses on the local sharemarket.",
+      "link": "https://www.news.com.au/finance/markets/australian-markets/asx-sheds-35bn-as-recession-warnings-and-wall-street-losses-hammer-australian-shares/news-story/97bb8cd19a0a962ce15b8246fa73ca1f?.tsrc=rss"
+    },
+    {
+      "id": "n5",
+      "source": "Yahoo Finance",
+      "title": "Wednesday Rally Trims Weekly Losses as Semiconductor Gauge Jumps Over 5% on the Day",
+      "summary": "Stock Preachers News Commentary - Stocks bounced hard Wednesday afternoon, with all four major indexes higher on the day even as the week-to-date tally stayed negative. The S&P 500 traded at 6,976.03 as of 1:55 p.m. ET Wednesday, up 1.20% on the day but down 1.28% on the week. The Nasdaq Composite gained 1.54% on the day while the PHLX Semiconductor Index jumped 5.44% on the day, helped along by a blowout earnings report from Oracle that lifted sentiment across the chip-linked cloud infrastructu",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/wednesday-rally-trims-weekly-losses-192800831.html?.tsrc=rss"
+    },
+    {
+      "id": "n20",
+      "source": "ABC News",
+      "title": "US, Saudi interests circling major Australian gas producer sparks concern",
+      "summary": "A US-based firm has just become the majority shareholder of Santos, one of Australia's largest oil and gas companies, prompting warnings that the takeover may not be in the nation's interest.",
+      "link": "https://www.abc.net.au/news/2026-12-17/domestic-gas-fear-amid-santos-takeover-speculation/107498218"
+    }
+  ],
+  "aus": {
+    "item_id": "n28",
+    "tag": "ASX",
+    "headline": "Recession Fear Wipes $35b Off ASX",
+    "body": "Aussie shares fell for a fourth day in a row on mild recession fears and Wall St weakness.",
+    "why": "The sell-off cut $35bn from the value of local investors' shares.",
+    "figure": "$35bn",
+    "figure_label": "Wiped from Aussie shares",
+    "mood": "worried"
+  },
+  "us": {
+    "item_id": "n5",
+    "tag": "Wall Street",
+    "headline": "Chip Stocks Jump 5.44%",
+    "body": "US stocks bounced Wednesday as a chip index leapt 5.44% after strong Oracle results.",
+    "why": "Big US tech swings set the tone for share markets worldwide.",
+    "figure": "+5.44%",
+    "figure_label": "Chip index gain on the day",
+    "mood": "celebrating"
+  },
+  "biz": {
+    "item_id": "n20",
+    "tag": "Deals",
+    "headline": "US Firm Takes Control Of Santos",
+    "body": "A US-based firm is now the majority shareholder of gas giant Santos.",
+    "why": "Santos is one of the nation's biggest energy producers, raising local concern.",
+    "figure": null,
+    "figure_label": null,
+    "mood": "shocked"
+  }
+}
