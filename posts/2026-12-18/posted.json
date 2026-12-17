@@ -1,0 +1,24 @@
+{
+ "mediaId": "18223759990356725",
+ "storyId": "17916820212582928",
+ "username": "byte.finance.au",
+ "format": "3:4",
+ "postedAt": "2026-12-17T20:31:09.393Z",
+ "stories": {
+  "aus": {
+   "headline": "More David Jones Stores Shut",
+   "source": "ABC News",
+   "link": "https://www.abc.net.au/news/2026-12-17/david-jones-more-store-closures-receivers/107510922"
+  },
+  "us": {
+   "headline": "US Votes To Ban Chinese Cars",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html"
+  },
+  "biz": {
+   "headline": "Taiwan Semi Picks Texas",
+   "source": "Yahoo Finance",
+   "link": "https://www.fool.com/investing/2026/12/17/taiwan-semi-locks-in-on-texas-county-for-226-billion-project/?.tsrc=rss"
+  }
+ }
+}
