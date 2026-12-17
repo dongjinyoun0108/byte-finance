@@ -1,0 +1,55 @@
+{
+  "items": [
+    {
+      "id": "n40",
+      "source": "ABC News",
+      "title": "More bad news for retail workers with further David Jones stores to close",
+      "summary": "After already announcing 19 of its 38 stores would close, David Jones is now going to shutter more of its department stores across Australia. The workers' union believes this puts another 510 retail jobs on the chopping block.",
+      "link": "https://www.abc.net.au/news/2026-12-17/david-jones-more-store-closures-receivers/107510922"
+    },
+    {
+      "id": "n3",
+      "source": "CNBC",
+      "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+      "summary": "The bipartisan bill, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry.",
+      "link": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html"
+    },
+    {
+      "id": "n1",
+      "source": "Yahoo Finance",
+      "title": "Taiwan Semi Locks in on Texas County For $22.6 Billion Project",
+      "summary": "U.S. chip designers are getting a second domestic home for leading-edge manufacturing.",
+      "link": "https://www.fool.com/investing/2026/12/17/taiwan-semi-locks-in-on-texas-county-for-226-billion-project/?.tsrc=rss"
+    }
+  ],
+  "aus": {
+    "item_id": "n40",
+    "tag": "Jobs",
+    "headline": "More David Jones Stores Shut",
+    "body": "David Jones will close more department stores on top of the 19 already announced.",
+    "why": "The union says another 510 Australian retail jobs are now at risk.",
+    "figure": "510",
+    "figure_label": "Retail jobs at risk, per union",
+    "mood": "worried"
+  },
+  "us": {
+    "item_id": "n3",
+    "tag": "US economy",
+    "headline": "US Votes To Ban Chinese Cars",
+    "body": "Congress passed a bipartisan bill barring Chinese vehicles and sent it to Trump.",
+    "why": "It is a major protectionist step for the US car industry.",
+    "figure": null,
+    "figure_label": null,
+    "mood": "shocked"
+  },
+  "biz": {
+    "item_id": "n1",
+    "tag": "Tech",
+    "headline": "Taiwan Semi Picks Texas",
+    "body": "Taiwan Semi has settled on a Texas county for a $22.6 billion chip project.",
+    "why": "Leading-edge chipmaking gets a second home in the US.",
+    "figure": "$22.6b",
+    "figure_label": "Texas chip project",
+    "mood": "newspaper"
+  }
+}
