@@ -1,0 +1,55 @@
+{
+  "items": [
+    {
+      "id": "n24",
+      "source": "Yahoo Finance",
+      "title": "Wall Street’s AI surge lifts Aussie shares",
+      "summary": "Technology stocks and the big four banks have powered the ASX 200 to a second straight positive session, buoyed by a surging Wall Street overnight.",
+      "link": "https://www.news.com.au/finance/markets/australian-markets/tech-sector-and-big-four-banks-lift-asx-following-strong-wall-street-surge/news-story/3dcde9790ce7147c29e1799df7fe6ca2?.tsrc=rss"
+    },
+    {
+      "id": "n13",
+      "source": "Yahoo Finance",
+      "title": "Nvidia, AI and Other Tech Stocks Pop as Dow Soars 1,000 Points",
+      "summary": "The stock market rebounded bigtime this week, with Nvidia leading the charge despite Commerce Secretary Howard Lutnick‘s testimony on the Jensen Huang scandal Thursday. According to CNN, the Dow climbed 1,057 points, or 2.2 percent, on December 17 — marking the biggest one-day increase since Huang, 63, was reinstated as CEO of the company last […]",
+      "link": "https://firstformoney.com/nvidia-ai-and-other-tech-stocks-pop-as-dow-soars-1000-points/?.tsrc=rss"
+    },
+    {
+      "id": "n23",
+      "source": "ABC News",
+      "title": "Nearly 5,000 people affected by AMP Bank cyber attack",
+      "summary": "Financial services giant AMP Bank is the latest victim of Australian businesses targeted by cybercriminals, with the data of nearly 5,000 people leaked.",
+      "link": "https://www.abc.net.au/news/2026-12-18/amp-confirms-cyber-attack-affecting-nearly-5000-people/107518942"
+    }
+  ],
+  "aus": {
+    "item_id": "n24",
+    "tag": "ASX",
+    "headline": "AI Rally Lifts Aussie Shares",
+    "body": "The local share market rose again, its second up day in a row, led by tech and banks.",
+    "why": "Strength on Wall Street carried through to Australian markets.",
+    "figure": null,
+    "figure_label": null,
+    "mood": "celebrating"
+  },
+  "us": {
+    "item_id": "n13",
+    "tag": "Wall Street",
+    "headline": "Dow Soars Over 1,000 Points",
+    "body": "The Dow jumped 1,057 points, or 2.2%, as Nvidia led a tech rebound.",
+    "why": "Wall Street swings tend to set the tone for the ASX.",
+    "figure": "+2.2%",
+    "figure_label": "Dow, one-day gain",
+    "mood": "finger_gun"
+  },
+  "biz": {
+    "item_id": "n23",
+    "tag": "Banks",
+    "headline": "AMP Bank Hit By Cyber Attack",
+    "body": "AMP Bank says data belonging to almost 5,000 people was leaked in a cyber attack.",
+    "why": "AMP joins a growing list of Australian firms hit by cybercriminals.",
+    "figure": "5,000",
+    "figure_label": "People affected, nearly",
+    "mood": "worried"
+  }
+}
