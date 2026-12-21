@@ -1,0 +1,55 @@
+{
+  "items": [
+    {
+      "id": "n20",
+      "source": "Yahoo Finance",
+      "title": "Australian Shares Close Higher; Electro Optic Systems Surges After Dutch Contract Expansion",
+      "summary": "Australian shares ended higher on Monday with all 11 ASX sectors in the green, led by a rally in inf",
+      "link": "https://au.finance.yahoo.com/news/australian-shares-close-higher-electro-055014696.html?.tsrc=rss"
+    },
+    {
+      "id": "n9",
+      "source": "Yahoo Finance",
+      "title": "S&P 500 Rallies Ahead of Christmas, But Could Still Face Historic Year-End Losing Streak",
+      "summary": "A rebound in stocks heading into Christmas could offer investors some relief following weeks of uncertainty over the cost of artificial intelligence investments and rising interest rates. The S&P 500 rose 0.3 percent as of 12:30 p.m. ET on Monday, December 21, putting the benchmark index on track for its strongest four-day performance since April […]",
+      "link": "https://firstformoney.com/sp-500-rallies-ahead-of-christmas-but-could-still-face-historic-year-end-losing-streak/?.tsrc=rss"
+    },
+    {
+      "id": "n18",
+      "source": "CNBC",
+      "title": "Capital One to buy Cars.com for about $993 million",
+      "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+      "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+    }
+  ],
+  "aus": {
+    "item_id": "n20",
+    "tag": "ASX",
+    "headline": "ASX Ends Day With Every Sector Up",
+    "body": "Local shares finished Monday higher, with gains spread across the whole market.",
+    "why": "A broad rise lifts the value of most Aussie super funds.",
+    "figure": "11",
+    "figure_label": "ASX sectors that rose",
+    "mood": "celebrating"
+  },
+  "us": {
+    "item_id": "n9",
+    "tag": "Wall Street",
+    "headline": "US Stocks Lift Before Christmas",
+    "body": "The S&P 500 climbed on Monday after weeks of worry over AI costs and rates.",
+    "why": "Wall Street moves often set the tone for the ASX open.",
+    "figure": "+0.3%",
+    "figure_label": "S&P 500 by Monday midday",
+    "mood": "coffee"
+  },
+  "biz": {
+    "item_id": "n18",
+    "tag": "Deals",
+    "headline": "Capital One Snaps Up Car Site",
+    "body": "US lender Capital One has agreed to take over an online car marketplace.",
+    "why": "Banks are pushing deeper into how people shop for cars.",
+    "figure": "$993m",
+    "figure_label": "Approximate deal value",
+    "mood": "finger_gun"
+  }
+}
