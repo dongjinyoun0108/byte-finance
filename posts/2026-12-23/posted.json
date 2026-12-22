@@ -1,0 +1,24 @@
+{
+ "mediaId": "17910124497352478",
+ "storyId": "17935071594426910",
+ "username": "byte.finance.au",
+ "format": "3:4",
+ "postedAt": "2026-12-22T20:30:50.645Z",
+ "stories": {
+  "aus": {
+   "headline": "RBA Puts Rate Hike Back On Table",
+   "source": "Yahoo Finance",
+   "link": "https://www.news.com.au/finance/markets/australian-markets/what-it-considers-necessary-asx-trims-gains-as-reserve-bank-dampens-rate-cut-hopes/news-story/65477eecbc057b2a3cf351f3d868abf1?.tsrc=rss"
+  },
+  "us": {
+   "headline": "Nvidia Drops On Chip Curbs",
+   "source": "Yahoo Finance",
+   "link": "https://www.tikr.com/blog/nvidia-falls-4-as-congress-passes-chip-export-curbs-schumer-warns-of-the-first-step-of-many?ref=yahoofinance&tlnk=yf-261222-vr7c9r4v&.tsrc=rss"
+  },
+  "biz": {
+   "headline": "Veggie Cartel Fined $12m",
+   "source": "ABC News",
+   "link": "https://www.abc.net.au/news/rural/2026-12-22/perfection-fresh-to-pay12-million-for-vegetable-cartel/107528654"
+  }
+ }
+}
