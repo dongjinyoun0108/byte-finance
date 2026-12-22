@@ -1,0 +1,55 @@
+{
+  "items": [
+    {
+      "id": "n27",
+      "source": "Yahoo Finance",
+      "title": "Fears of rate hike pain hits ASX",
+      "summary": "Markets had priced in rate cuts – but the Reserve Bank’s latest Minutes have put a February hike firmly back on the table, spooking investors.",
+      "link": "https://www.news.com.au/finance/markets/australian-markets/what-it-considers-necessary-asx-trims-gains-as-reserve-bank-dampens-rate-cut-hopes/news-story/65477eecbc057b2a3cf351f3d868abf1?.tsrc=rss"
+    },
+    {
+      "id": "n16",
+      "source": "Yahoo Finance",
+      "title": "Nvidia Falls 4% as Congress Passes Chip Export Curbs: Schumer Warns of “The First Step of Many”",
+      "summary": "Key TakeawaysNvidia fell 4%, with two toolmakers lower, after the House passed a chip export-control package 331-0. The China AI-chip ban takes little from Nvidia, whose outlook already assumes no China data center compute revenue.",
+      "link": "https://www.tikr.com/blog/nvidia-falls-4-as-congress-passes-chip-export-curbs-schumer-warns-of-the-first-step-of-many?ref=yahoofinance&tlnk=yf-261222-vr7c9r4v&.tsrc=rss"
+    },
+    {
+      "id": "n29",
+      "source": "ABC News",
+      "title": "Court slaps vegetable supplier with $12m fine after 'egregious' cartel conduct",
+      "summary": "One of Australia's largest vegetable wholesalers Perfection Fresh has been fined $12 million for fixing the price of broccoli, cauliflower and iceberg lettuce supplied to supermarket Aldi.",
+      "link": "https://www.abc.net.au/news/rural/2026-12-22/perfection-fresh-to-pay12-million-for-vegetable-cartel/107528654"
+    }
+  ],
+  "aus": {
+    "item_id": "n27",
+    "tag": "Interest rates",
+    "headline": "RBA Puts Rate Hike Back On Table",
+    "body": "RBA minutes revived talk of a February rate hike, unsettling ASX investors.",
+    "why": "Higher rates mean bigger repayments on variable home loans.",
+    "figure": null,
+    "figure_label": null,
+    "mood": "worried"
+  },
+  "us": {
+    "item_id": "n16",
+    "tag": "Tech",
+    "headline": "Nvidia Drops On Chip Curbs",
+    "body": "Nvidia shares slid 4% as US lawmakers voted 331-0 to curb chip exports to China.",
+    "why": "US tech moves set the tone for global share markets.",
+    "figure": "-4%",
+    "figure_label": "Nvidia shares on the day",
+    "mood": "shocked"
+  },
+  "biz": {
+    "item_id": "n29",
+    "tag": "Big business",
+    "headline": "Veggie Cartel Fined $12m",
+    "body": "Perfection Fresh was fined $12m for fixing vegetable prices on produce sold to Aldi.",
+    "why": "The penalty shows courts cracking down on supplier price fixing.",
+    "figure": "$12m",
+    "figure_label": "Penalty for price fixing",
+    "mood": "thinking"
+  }
+}
