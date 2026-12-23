@@ -1,0 +1,24 @@
+{
+ "mediaId": "18030851105939716",
+ "storyId": "18146188366626514",
+ "username": "byte.finance.au",
+ "format": "3:4",
+ "postedAt": "2026-12-23T20:31:01.359Z",
+ "stories": {
+  "aus": {
+   "headline": "ASX Up As Woodside Ships LNG",
+   "source": "Yahoo Finance",
+   "link": "https://au.finance.yahoo.com/news/australian-shares-close-higher-woodside-055041994.html?.tsrc=rss"
+  },
+  "us": {
+   "headline": "Wall St Rises As Inflation Cools",
+   "source": "Yahoo Finance",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/correction-us-equity-indexes-rise-185826035.html?.tsrc=rss"
+  },
+  "biz": {
+   "headline": "Coles Gains As Woolies Hurts",
+   "source": "ABC News",
+   "link": "https://www.abc.net.au/news/2026-12-23/coles-sales-boost-as-woolworths-struggles-to-recover/107527820"
+  }
+ }
+}
