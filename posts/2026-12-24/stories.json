@@ -1,0 +1,55 @@
+{
+  "items": [
+    {
+      "id": "n22",
+      "source": "Yahoo Finance",
+      "title": "Australian Shares Close Higher; Woodside Energy Gains After Debut LNG Shipment From Scarborough Project",
+      "summary": "Australian shares closed higher on Wednesday as investors took view of increasing oil prices as well",
+      "link": "https://au.finance.yahoo.com/news/australian-shares-close-higher-woodside-055041994.html?.tsrc=rss"
+    },
+    {
+      "id": "n9",
+      "source": "Yahoo Finance",
+      "title": "Correction: Update: US Equity Indexes Rise Despite AI Trade Volatility as November Inflation Cools",
+      "summary": "(Corrects the Dow Jones Industrial Average index in the fourth paragraph.) US equity indexes rose",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/correction-us-equity-indexes-rise-185826035.html?.tsrc=rss"
+    },
+    {
+      "id": "n24",
+      "source": "ABC News",
+      "title": "Coles trumpets sales boost as losses mount for Woolworths",
+      "summary": "Supermarket giant Coles says its sales have risen since the debilitating cyber-attack on its major rival Woolworths halted online ordering and crippled distribution and supply chains.",
+      "link": "https://www.abc.net.au/news/2026-12-23/coles-sales-boost-as-woolworths-struggles-to-recover/107527820"
+    }
+  ],
+  "aus": {
+    "item_id": "n22",
+    "tag": "ASX",
+    "headline": "ASX Up As Woodside Ships LNG",
+    "body": "Local shares closed higher Wednesday as Woodside gained on its first Scarborough cargo.",
+    "why": "Rising oil prices helped lift energy stocks on the local market.",
+    "figure": null,
+    "figure_label": null,
+    "mood": "celebrating"
+  },
+  "us": {
+    "item_id": "n9",
+    "tag": "Wall Street",
+    "headline": "Wall St Rises As Inflation Cools",
+    "body": "US stock indexes climbed as November inflation came in cooler, despite AI swings.",
+    "why": "Cooler US inflation sways global markets, the ASX included.",
+    "figure": null,
+    "figure_label": null,
+    "mood": "coffee"
+  },
+  "biz": {
+    "item_id": "n24",
+    "tag": "Retail",
+    "headline": "Coles Gains As Woolies Hurts",
+    "body": "Coles says sales rose after a cyber-attack halted online orders at rival Woolworths.",
+    "why": "Grocery shoppers are shifting between the nation's two big chains.",
+    "figure": null,
+    "figure_label": null,
+    "mood": "shocked"
+  }
+}
