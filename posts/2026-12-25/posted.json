@@ -1,0 +1,24 @@
+{
+ "mediaId": "18141164998737465",
+ "storyId": "18114442091188523",
+ "username": "byte.finance.au",
+ "format": "3:4",
+ "postedAt": "2026-12-24T20:30:52.682Z",
+ "stories": {
+  "aus": {
+   "headline": "ASX Ends Short Day Higher",
+   "source": "Yahoo Finance",
+   "link": "https://au.finance.yahoo.com/news/australian-shares-close-higher-fortescue-042400441.html?.tsrc=rss"
+  },
+  "us": {
+   "headline": "Chip Curbs Cool S&P Rally",
+   "source": "Yahoo Finance",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-chip-stocks-slip-183513972.html?.tsrc=rss"
+  },
+  "biz": {
+   "headline": "Job Provider MatchWorks Hacked",
+   "source": "ABC News",
+   "link": "https://www.abc.net.au/news/2026-12-24/matchworks-data-cyber-attack-centrelink-medical-information/107535870"
+  }
+ }
+}
