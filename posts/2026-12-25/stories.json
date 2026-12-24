@@ -1,0 +1,55 @@
+{
+  "items": [
+    {
+      "id": "n23",
+      "source": "Yahoo Finance",
+      "title": "Australian Shares Close Higher; Fortescue Concludes Sales Talks With China Mineral Resources Group",
+      "summary": "Australian shares closed higher after a shortened trading session on Thursday, tracking gains on Wal",
+      "link": "https://au.finance.yahoo.com/news/australian-shares-close-higher-fortescue-042400441.html?.tsrc=rss"
+    },
+    {
+      "id": "n13",
+      "source": "Yahoo Finance",
+      "title": "S&P 500, chip stocks slip as Trump says he will sign chip export bill",
+      "summary": "Investing.com -- The S&P 500 pulled back from its highs on Thursday closing up 0.65%, after President Donald Trump told NBC News he would sign new semiconductor export control legislation into law. Chip stocks fell on the news.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-chip-stocks-slip-183513972.html?.tsrc=rss"
+    },
+    {
+      "id": "n18",
+      "source": "ABC News",
+      "title": "Job provider MatchWorks hit by cyber attack affecting 25,000 clients",
+      "summary": "Employment services provider MatchWorks is the latest organisation to be caught in a data breach, with some information suggesting unauthorised access to client Centrelink payment and health information.",
+      "link": "https://www.abc.net.au/news/2026-12-24/matchworks-data-cyber-attack-centrelink-medical-information/107535870"
+    }
+  ],
+  "aus": {
+    "item_id": "n23",
+    "tag": "ASX",
+    "headline": "ASX Ends Short Day Higher",
+    "body": "Local shares finished up in a shortened Thursday session, following Wall Street gains.",
+    "why": "Moves on the ASX flow through to most super funds.",
+    "figure": null,
+    "figure_label": null,
+    "mood": "coffee"
+  },
+  "us": {
+    "item_id": "n13",
+    "tag": "Wall Street",
+    "headline": "Chip Curbs Cool S&P Rally",
+    "body": "The S&P 500 closed higher but off its peak after Trump backed a new chip export law.",
+    "why": "Many Aussie super funds hold big US tech shares.",
+    "figure": "+0.65%",
+    "figure_label": "S&P 500 Thursday close",
+    "mood": "thinking"
+  },
+  "biz": {
+    "item_id": "n18",
+    "tag": "Big business",
+    "headline": "Job Provider MatchWorks Hacked",
+    "body": "A data breach at employment services firm MatchWorks has hit 25,000 clients.",
+    "why": "Exposed details may include Centrelink payment and health data.",
+    "figure": "25,000",
+    "figure_label": "Clients affected",
+    "mood": "worried"
+  }
+}
