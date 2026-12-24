@@ -722,5 +722,243 @@
         "body": "The rate, how often interest is paid, fees, balance limits and withdrawal rules all vary between accounts."
       }
     ]
+  },
+  {
+    "id": "work-deductions",
+    "title": "Claiming work\ndeductions",
+    "pose": "quarter_zip",
+    "tags": [
+      "#Tax",
+      "#TaxTime"
+    ],
+    "steps": [
+      {
+        "head": "What a deduction is",
+        "body": "A deduction is a cost subtracted from income, which lowers the taxable income that tax is worked out on."
+      },
+      {
+        "head": "Rule 1: you paid for it",
+        "body": "The money was spent by the person claiming, and their employer didn't pay them back."
+      },
+      {
+        "head": "Rule 2: linked to work",
+        "body": "The expense directly relates to earning income. Private costs, like normal trips between home and work, don't count."
+      },
+      {
+        "head": "Rule 3: keep a record",
+        "figure": "$300",
+        "figureLabel": "total work claims, no receipts",
+        "body": "A record is needed, usually a receipt. If total work claims are $300 or less, notes showing how they were worked out can do."
+      }
+    ]
+  },
+  {
+    "id": "market-cap",
+    "title": "What is\nmarket cap?",
+    "pose": "trading_desk",
+    "tags": [
+      "#ASX",
+      "#Shares"
+    ],
+    "steps": [
+      {
+        "head": "A company's price tag",
+        "body": "Market capitalisation is the total market value of all of a listed company's shares at the current share price."
+      },
+      {
+        "head": "The formula",
+        "figure": "$10m",
+        "figureLabel": "$10 share x 1 million shares",
+        "body": "Multiply the share price by the number of shares on issue. A $10 share with 1 million shares on issue makes $10 million."
+      },
+      {
+        "head": "It moves with the price",
+        "body": "When the share price changes, market cap changes with it, even if nothing inside the company has changed."
+      },
+      {
+        "head": "Ranking by size",
+        "body": "Market cap is used to rank listed companies by size, for example to decide which ones make up the ASX 200."
+      }
+    ]
+  },
+  {
+    "id": "interest-only",
+    "title": "How interest-only\nloans work",
+    "pose": "thinking",
+    "tags": [
+      "#HomeLoans",
+      "#Mortgages"
+    ],
+    "steps": [
+      {
+        "head": "Paying just the interest",
+        "body": "On an interest-only home loan, repayments cover only the interest. The amount borrowed doesn't go down."
+      },
+      {
+        "head": "For a set period",
+        "figure": "5 years",
+        "figureLabel": "example interest-only period",
+        "body": "The interest-only period lasts a set time, such as five years. Then the loan switches to principal and interest."
+      },
+      {
+        "head": "Repayments then jump",
+        "figure": "$3,250",
+        "figureLabel": "a month after, up from $2,010",
+        "body": "In a Moneysmart example of a $500,000 loan, repayments rise from $2,010 to $3,250 a month when the period ends."
+      },
+      {
+        "head": "More interest overall",
+        "body": "The rate can be higher than on a principal and interest loan, so more is paid over the life of the loan."
+      }
+    ]
+  },
+  {
+    "id": "trade-balance",
+    "title": "What is the\ntrade balance?",
+    "pose": "kangaroo",
+    "tags": [
+      "#Economy",
+      "#Trade"
+    ],
+    "steps": [
+      {
+        "head": "Exports minus imports",
+        "body": "The trade balance is the value of goods and services Australia exports, minus the value of what it imports."
+      },
+      {
+        "head": "Surplus or deficit",
+        "body": "A positive balance is a trade surplus. A negative balance, when imports are bigger, is a trade deficit."
+      },
+      {
+        "head": "Part of GDP",
+        "body": "Net exports count towards GDP, which is why the trade balance is the most discussed part of the current account."
+      },
+      {
+        "head": "The bigger picture",
+        "body": "The current account adds income flows like wages and dividends. It is always offset by the capital and financial account."
+      }
+    ]
+  },
+  {
+    "id": "deposit-protection",
+    "title": "How bank deposits\nare protected",
+    "pose": "umbrella",
+    "tags": [
+      "#Banking",
+      "#Savings"
+    ],
+    "steps": [
+      {
+        "head": "A government safety net",
+        "body": "The Financial Claims Scheme protects deposits if a bank, building society or credit union fails."
+      },
+      {
+        "head": "The limit",
+        "figure": "$250,000",
+        "figureLabel": "per account holder, per ADI",
+        "body": "Deposits are covered up to $250,000 per account holder at each authorised deposit-taking institution (ADI)."
+      },
+      {
+        "head": "Each ADI counts separately",
+        "body": "The limit applies at each ADI. An account holder can be a person, or an entity such as a company or trust."
+      },
+      {
+        "head": "Paid back quickly",
+        "figure": "7 days",
+        "figureLabel": "target to return deposits",
+        "body": "If the scheme is activated, APRA runs it and aims to return deposits to account holders within seven days."
+      }
+    ]
+  },
+  {
+    "id": "lito",
+    "title": "What is the low\nincome tax offset?",
+    "pose": "coffee",
+    "tags": [
+      "#Tax",
+      "#TaxTime"
+    ],
+    "steps": [
+      {
+        "head": "An offset, not a deduction",
+        "body": "A tax offset cuts the tax payable directly, rather than lowering taxable income like a deduction does."
+      },
+      {
+        "head": "Up to $700",
+        "figure": "$700",
+        "figureLabel": "max offset, income to $37,500",
+        "body": "Australian residents for tax purposes with taxable income of $37,500 or less currently get the full $700 offset."
+      },
+      {
+        "head": "Phasing out",
+        "figure": "$66,667",
+        "figureLabel": "income where the offset ends",
+        "body": "Above $37,500 the offset shrinks in two stages, reaching zero at a taxable income of $66,667."
+      },
+      {
+        "head": "Applied automatically",
+        "body": "There is no separate form. The ATO works it out after a tax return is lodged. It can cut tax to $0 but isn't paid as cash."
+      }
+    ]
+  },
+  {
+    "id": "t2-settlement",
+    "title": "What is T+2\nsettlement?",
+    "pose": "cbd_strut",
+    "tags": [
+      "#ASX",
+      "#Shares"
+    ],
+    "steps": [
+      {
+        "head": "Trade day is T",
+        "body": "When shares change hands on the ASX, the day the trade is made is called T, the trade date."
+      },
+      {
+        "head": "Two business days later",
+        "figure": "T+2",
+        "figureLabel": "settlement day",
+        "body": "The trade settles two business days after the trade date. That is when the money and the shares actually swap."
+      },
+      {
+        "head": "CHESS does the swap",
+        "body": "ASX's CHESS system moves legal ownership of the shares in exchange for the money on settlement day."
+      },
+      {
+        "head": "Faster cycles discussed",
+        "body": "ASX has consulted the industry on a possible move to T+1, one business day. For now, ASX trades settle on T+2."
+      }
+    ]
+  },
+  {
+    "id": "federal-budget",
+    "title": "What is the\nfederal budget?",
+    "pose": "newspaper",
+    "tags": [
+      "#Economy",
+      "#Budget"
+    ],
+    "steps": [
+      {
+        "head": "The yearly plan",
+        "body": "The federal budget sets out what the government expects to collect and spend. By law there is one Budget each year."
+      },
+      {
+        "head": "Where revenue comes from",
+        "figure": "$815b",
+        "figureLabel": "estimated revenue, 2026–27",
+        "body": "Most revenue is tax. Individuals' income tax is the biggest source, followed by company taxes and GST."
+      },
+      {
+        "head": "Where spending goes",
+        "figure": "$833b",
+        "figureLabel": "estimated spending, 2026–27",
+        "body": "Social security and welfare is the largest single area of spending, ahead of health, education and defence."
+      },
+      {
+        "head": "Surplus or deficit",
+        "body": "Spending above revenue is a deficit, below it is a surplus. A mid-year update, MYEFO, comes within six months."
+      }
+    ]
   }
 ]

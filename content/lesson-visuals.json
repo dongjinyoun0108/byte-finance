@@ -4800,5 +4800,1075 @@
     ]
    }
   ]
+ },
+ "work-deductions": {
+  "type": "flow",
+  "field": "#DDD6F3",
+  "endPose": "quarter_zip",
+  "nodes": {
+   "inc": {
+    "x": 200,
+    "y": 110,
+    "label": "Income",
+    "w": 260
+   },
+   "ded": {
+    "x": 200,
+    "y": 400,
+    "label": "Work deduction",
+    "sub": "subtracted from income",
+    "w": 320,
+    "tone": "gold"
+   },
+   "tax": {
+    "x": 200,
+    "y": 680,
+    "label": "Taxable income",
+    "sub": "what tax is worked out on",
+    "w": 320,
+    "tone": "ink"
+   },
+   "r1": {
+    "x": 760,
+    "y": 110,
+    "label": "Rule 1: you paid",
+    "sub": "not paid back by employer",
+    "w": 340,
+    "tone": "blue"
+   },
+   "r2": {
+    "x": 760,
+    "y": 330,
+    "label": "Rule 2: linked to work",
+    "sub": "not a private cost",
+    "w": 340,
+    "tone": "mint"
+   },
+   "r3": {
+    "x": 760,
+    "y": 560,
+    "label": "Rule 3: keep a record",
+    "sub": "usually a receipt",
+    "w": 340,
+    "tone": "paper"
+   }
+  },
+  "edges": [
+   {
+    "id": "id",
+    "from": "inc",
+    "to": "ded",
+    "label": "minus"
+   },
+   {
+    "id": "dt",
+    "from": "ded",
+    "to": "tax",
+    "label": "leaves"
+   },
+   {
+    "id": "e1",
+    "from": "r1",
+    "to": "ded",
+    "dashed": true
+   },
+   {
+    "id": "e2",
+    "from": "r2",
+    "to": "ded",
+    "dashed": true
+   },
+   {
+    "id": "e3",
+    "from": "r3",
+    "to": "ded",
+    "dashed": true
+   }
+  ],
+  "steps": [
+   {
+    "show": [
+     "inc",
+     "ded",
+     "tax",
+     "id",
+     "dt"
+    ],
+    "flow": [
+     "id",
+     "dt"
+    ],
+    "focus": [
+     "inc",
+     "ded",
+     "tax"
+    ]
+   },
+   {
+    "show": [
+     "r1",
+     "e1"
+    ],
+    "flow": [
+     "e1"
+    ],
+    "focus": [
+     "r1",
+     "ded"
+    ],
+    "highlight": [
+     "r1"
+    ]
+   },
+   {
+    "show": [
+     "r2",
+     "e2"
+    ],
+    "flow": [
+     "e2"
+    ],
+    "focus": [
+     "r2",
+     "ded"
+    ],
+    "highlight": [
+     "r2"
+    ]
+   },
+   {
+    "show": [
+     "r3",
+     "e3"
+    ],
+    "flow": [
+     "e3"
+    ],
+    "focus": [
+     "r3",
+     "ded"
+    ],
+    "badge": "r3",
+    "badgeSide": "below"
+   }
+  ]
+ },
+ "market-cap": {
+  "type": "flow",
+  "field": "#C8DAF2",
+  "endPose": "trading_desk",
+  "nodes": {
+   "price": {
+    "x": 200,
+    "y": 120,
+    "label": "Share price",
+    "w": 280,
+    "tone": "blue"
+   },
+   "shares": {
+    "x": 800,
+    "y": 120,
+    "label": "Shares on issue",
+    "w": 300,
+    "tone": "paper"
+   },
+   "cap": {
+    "x": 500,
+    "y": 400,
+    "label": "Market cap",
+    "sub": "total market value",
+    "w": 320,
+    "tone": "gold"
+   },
+   "trade": {
+    "x": 180,
+    "y": 660,
+    "label": "Price changes",
+    "sub": "with every trade",
+    "w": 300,
+    "tone": "red"
+   },
+   "rank": {
+    "x": 800,
+    "y": 660,
+    "label": "Ranked by size",
+    "sub": "e.g. who is in the ASX 200",
+    "w": 340,
+    "tone": "ink"
+   }
+  },
+  "edges": [
+   {
+    "id": "pc",
+    "from": "price",
+    "to": "cap",
+    "label": "times"
+   },
+   {
+    "id": "sc",
+    "from": "shares",
+    "to": "cap"
+   },
+   {
+    "id": "tp",
+    "from": "trade",
+    "to": "price",
+    "bend": -40,
+    "dashed": true
+   },
+   {
+    "id": "cr",
+    "from": "cap",
+    "to": "rank"
+   }
+  ],
+  "steps": [
+   {
+    "show": [
+     "cap"
+    ],
+    "focus": [
+     "cap"
+    ]
+   },
+   {
+    "show": [
+     "price",
+     "shares",
+     "pc",
+     "sc"
+    ],
+    "flow": [
+     "pc",
+     "sc"
+    ],
+    "focus": [
+     "price",
+     "shares",
+     "cap"
+    ],
+    "badge": "cap",
+    "badgeSide": "below"
+   },
+   {
+    "show": [
+     "trade",
+     "tp"
+    ],
+    "flow": [
+     "tp"
+    ],
+    "focus": [
+     "trade",
+     "price",
+     "cap"
+    ],
+    "wobble": [
+     "cap"
+    ]
+   },
+   {
+    "show": [
+     "rank",
+     "cr"
+    ],
+    "flow": [
+     "cr"
+    ],
+    "focus": [
+     "cap",
+     "rank"
+    ],
+    "highlight": [
+     "rank"
+    ]
+   }
+  ]
+ },
+ "interest-only": {
+  "type": "flow",
+  "field": "#F3D5CE",
+  "endPose": "thinking",
+  "nodes": {
+   "loan": {
+    "x": 200,
+    "y": 120,
+    "label": "Amount borrowed",
+    "sub": "stays the same",
+    "w": 320,
+    "tone": "ink"
+   },
+   "io": {
+    "x": 780,
+    "y": 120,
+    "label": "Interest-only period",
+    "sub": "interest repayments only",
+    "w": 360,
+    "tone": "blue"
+   },
+   "pi": {
+    "x": 780,
+    "y": 430,
+    "label": "Principal and interest",
+    "sub": "balance starts to fall",
+    "w": 360,
+    "tone": "mint"
+   },
+   "total": {
+    "x": 200,
+    "y": 680,
+    "label": "Total interest",
+    "sub": "more over the life of the loan",
+    "w": 340,
+    "tone": "red"
+   }
+  },
+  "edges": [
+   {
+    "id": "li",
+    "from": "loan",
+    "to": "io",
+    "label": "interest"
+   },
+   {
+    "id": "ip",
+    "from": "io",
+    "to": "pi",
+    "label": "period ends"
+   },
+   {
+    "id": "pt",
+    "from": "pi",
+    "to": "total",
+    "dashed": true
+   },
+   {
+    "id": "lt",
+    "from": "loan",
+    "to": "total",
+    "dashed": true
+   }
+  ],
+  "steps": [
+   {
+    "show": [
+     "loan",
+     "io",
+     "li"
+    ],
+    "flow": [
+     "li"
+    ],
+    "focus": [
+     "loan",
+     "io"
+    ]
+   },
+   {
+    "show": [],
+    "focus": [
+     "io"
+    ],
+    "badge": "io",
+    "badgeSide": "below",
+    "highlight": [
+     "io"
+    ]
+   },
+   {
+    "show": [
+     "pi",
+     "ip"
+    ],
+    "flow": [
+     "ip"
+    ],
+    "focus": [
+     "io",
+     "pi"
+    ],
+    "badge": "pi",
+    "badgeSide": "below"
+   },
+   {
+    "show": [
+     "total",
+     "pt",
+     "lt"
+    ],
+    "flow": [
+     "lt"
+    ],
+    "focus": [
+     "total",
+     "loan"
+    ],
+    "wobble": [
+     "total"
+    ]
+   }
+  ]
+ },
+ "trade-balance": {
+  "type": "flow",
+  "field": "#CFE8D8",
+  "endPose": "kangaroo",
+  "nodes": {
+   "exp": {
+    "x": 200,
+    "y": 120,
+    "label": "Exports",
+    "sub": "goods and services out",
+    "w": 300,
+    "tone": "mint"
+   },
+   "imp": {
+    "x": 800,
+    "y": 120,
+    "label": "Imports",
+    "sub": "goods and services in",
+    "w": 300,
+    "tone": "red"
+   },
+   "bal": {
+    "x": 500,
+    "y": 380,
+    "label": "Trade balance",
+    "sub": "surplus or deficit",
+    "w": 320,
+    "tone": "gold"
+   },
+   "gdp": {
+    "x": 170,
+    "y": 660,
+    "label": "GDP",
+    "sub": "net exports count",
+    "w": 260,
+    "tone": "blue"
+   },
+   "ca": {
+    "x": 590,
+    "y": 660,
+    "label": "Current account",
+    "sub": "plus income flows",
+    "w": 300,
+    "tone": "ink"
+   },
+   "cfa": {
+    "x": 880,
+    "y": 420,
+    "label": "Capital account",
+    "sub": "always offsets it",
+    "w": 220,
+    "tone": "paper"
+   }
+  },
+  "edges": [
+   {
+    "id": "eb",
+    "from": "exp",
+    "to": "bal",
+    "label": "plus"
+   },
+   {
+    "id": "ib",
+    "from": "imp",
+    "to": "bal",
+    "label": "minus"
+   },
+   {
+    "id": "bg",
+    "from": "bal",
+    "to": "gdp"
+   },
+   {
+    "id": "bc",
+    "from": "bal",
+    "to": "ca"
+   },
+   {
+    "id": "cc",
+    "from": "ca",
+    "to": "cfa",
+    "both": true,
+    "dashed": true
+   }
+  ],
+  "steps": [
+   {
+    "show": [
+     "exp",
+     "imp",
+     "bal",
+     "eb",
+     "ib"
+    ],
+    "flow": [
+     "eb",
+     "ib"
+    ],
+    "focus": [
+     "exp",
+     "imp",
+     "bal"
+    ]
+   },
+   {
+    "show": [],
+    "focus": [
+     "bal"
+    ],
+    "highlight": [
+     "bal"
+    ],
+    "wobble": [
+     "bal"
+    ]
+   },
+   {
+    "show": [
+     "gdp",
+     "bg"
+    ],
+    "flow": [
+     "bg"
+    ],
+    "focus": [
+     "bal",
+     "gdp"
+    ]
+   },
+   {
+    "show": [
+     "ca",
+     "cfa",
+     "bc",
+     "cc"
+    ],
+    "flow": [
+     "bc"
+    ],
+    "focus": [
+     "bal",
+     "ca",
+     "cfa"
+    ]
+   }
+  ]
+ },
+ "deposit-protection": {
+  "type": "flow",
+  "field": "#C9DDF1",
+  "endPose": "umbrella",
+  "nodes": {
+   "dep": {
+    "x": 200,
+    "y": 120,
+    "label": "Deposits",
+    "sub": "bank, building society",
+    "w": 300,
+    "tone": "paper"
+   },
+   "fcs": {
+    "x": 760,
+    "y": 120,
+    "label": "Financial Claims Scheme",
+    "sub": "government safety net",
+    "w": 380,
+    "tone": "gold"
+   },
+   "adiA": {
+    "x": 200,
+    "y": 420,
+    "label": "ADI one",
+    "sub": "covered to the limit",
+    "w": 300,
+    "tone": "blue"
+   },
+   "adiB": {
+    "x": 200,
+    "y": 660,
+    "label": "ADI two",
+    "sub": "covered to the limit",
+    "w": 300,
+    "tone": "blue"
+   },
+   "apra": {
+    "x": 760,
+    "y": 560,
+    "label": "APRA",
+    "sub": "runs it if activated",
+    "w": 300,
+    "tone": "ink"
+   }
+  },
+  "edges": [
+   {
+    "id": "df",
+    "from": "dep",
+    "to": "fcs",
+    "label": "protected by"
+   },
+   {
+    "id": "fa",
+    "from": "fcs",
+    "to": "adiA"
+   },
+   {
+    "id": "fb",
+    "from": "fcs",
+    "to": "adiB"
+   },
+   {
+    "id": "ad",
+    "from": "apra",
+    "to": "dep",
+    "bend": 40,
+    "label": "returns deposits"
+   }
+  ],
+  "steps": [
+   {
+    "show": [
+     "dep",
+     "fcs",
+     "df"
+    ],
+    "flow": [
+     "df"
+    ],
+    "focus": [
+     "dep",
+     "fcs"
+    ]
+   },
+   {
+    "show": [
+     "adiA",
+     "fa"
+    ],
+    "flow": [
+     "fa"
+    ],
+    "focus": [
+     "fcs",
+     "adiA"
+    ],
+    "badge": "adiA",
+    "badgeSide": "right"
+   },
+   {
+    "show": [
+     "adiB",
+     "fb"
+    ],
+    "flow": [
+     "fb"
+    ],
+    "focus": [
+     "adiA",
+     "adiB"
+    ],
+    "highlight": [
+     "adiA",
+     "adiB"
+    ]
+   },
+   {
+    "show": [
+     "apra",
+     "ad"
+    ],
+    "flow": [
+     "ad"
+    ],
+    "focus": [
+     "apra",
+     "dep"
+    ],
+    "badge": "apra",
+    "badgeSide": "above"
+   }
+  ]
+ },
+ "lito": {
+  "type": "flow",
+  "field": "#F4E2A2",
+  "endPose": "coffee",
+  "nodes": {
+   "inc": {
+    "x": 200,
+    "y": 120,
+    "label": "Taxable income",
+    "w": 300,
+    "tone": "paper"
+   },
+   "tax": {
+    "x": 200,
+    "y": 420,
+    "label": "Tax payable",
+    "w": 300,
+    "tone": "ink"
+   },
+   "off": {
+    "x": 780,
+    "y": 120,
+    "label": "Low income offset",
+    "sub": "cuts tax directly",
+    "w": 340,
+    "tone": "gold"
+   },
+   "fade": {
+    "x": 780,
+    "y": 440,
+    "label": "Phasing out",
+    "sub": "shrinks as income rises",
+    "w": 340,
+    "tone": "red"
+   },
+   "ato": {
+    "x": 450,
+    "y": 690,
+    "label": "ATO applies it",
+    "sub": "after the tax return",
+    "w": 340,
+    "tone": "blue"
+   }
+  },
+  "edges": [
+   {
+    "id": "it",
+    "from": "inc",
+    "to": "tax",
+    "label": "tax worked out"
+   },
+   {
+    "id": "ot",
+    "from": "off",
+    "to": "tax",
+    "label": "minus"
+   },
+   {
+    "id": "of",
+    "from": "off",
+    "to": "fade",
+    "dashed": true
+   },
+   {
+    "id": "at",
+    "from": "ato",
+    "to": "tax"
+   }
+  ],
+  "steps": [
+   {
+    "show": [
+     "inc",
+     "tax",
+     "off",
+     "it",
+     "ot"
+    ],
+    "flow": [
+     "it",
+     "ot"
+    ],
+    "focus": [
+     "inc",
+     "tax",
+     "off"
+    ]
+   },
+   {
+    "show": [],
+    "focus": [
+     "off"
+    ],
+    "badge": "off",
+    "badgeSide": "below",
+    "highlight": [
+     "off"
+    ]
+   },
+   {
+    "show": [
+     "fade",
+     "of"
+    ],
+    "flow": [
+     "of"
+    ],
+    "focus": [
+     "off",
+     "fade"
+    ],
+    "badge": "fade",
+    "badgeSide": "below"
+   },
+   {
+    "show": [
+     "ato",
+     "at"
+    ],
+    "flow": [
+     "at"
+    ],
+    "focus": [
+     "ato",
+     "tax"
+    ]
+   }
+  ]
+ },
+ "t2-settlement": {
+  "type": "flow",
+  "field": "#DDD6F3",
+  "endPose": "cbd_strut",
+  "nodes": {
+   "t": {
+    "x": 200,
+    "y": 120,
+    "label": "Trade date (T)",
+    "sub": "shares change hands",
+    "w": 320,
+    "tone": "paper"
+   },
+   "t2": {
+    "x": 800,
+    "y": 120,
+    "label": "Settlement day",
+    "sub": "two business days later",
+    "w": 320,
+    "tone": "gold"
+   },
+   "chess": {
+    "x": 800,
+    "y": 460,
+    "label": "CHESS",
+    "sub": "ASX settlement system",
+    "w": 300,
+    "tone": "ink"
+   },
+   "cash": {
+    "x": 300,
+    "y": 460,
+    "label": "Money",
+    "sub": "to the seller side",
+    "w": 280,
+    "tone": "mint"
+   },
+   "t1": {
+    "x": 500,
+    "y": 700,
+    "label": "T+1 discussed",
+    "sub": "one business day",
+    "w": 320,
+    "tone": "blue"
+   }
+  },
+  "edges": [
+   {
+    "id": "tt",
+    "from": "t",
+    "to": "t2",
+    "label": "two business days"
+   },
+   {
+    "id": "tc",
+    "from": "t2",
+    "to": "chess"
+   },
+   {
+    "id": "cm",
+    "from": "chess",
+    "to": "cash",
+    "both": true,
+    "label": "shares for money"
+   },
+   {
+    "id": "c1",
+    "from": "chess",
+    "to": "t1",
+    "dashed": true
+   }
+  ],
+  "steps": [
+   {
+    "show": [
+     "t"
+    ],
+    "focus": [
+     "t"
+    ]
+   },
+   {
+    "show": [
+     "t2",
+     "tt"
+    ],
+    "flow": [
+     "tt"
+    ],
+    "focus": [
+     "t",
+     "t2"
+    ],
+    "badge": "t2",
+    "badgeSide": "below"
+   },
+   {
+    "show": [
+     "chess",
+     "cash",
+     "tc",
+     "cm"
+    ],
+    "flow": [
+     "tc",
+     "cm"
+    ],
+    "focus": [
+     "chess",
+     "cash"
+    ]
+   },
+   {
+    "show": [
+     "t1",
+     "c1"
+    ],
+    "focus": [
+     "t1",
+     "chess"
+    ],
+    "highlight": [
+     "t1"
+    ]
+   }
+  ]
+ },
+ "federal-budget": {
+  "type": "flow",
+  "field": "#F3D5CE",
+  "endPose": "newspaper",
+  "nodes": {
+   "rev": {
+    "x": 200,
+    "y": 120,
+    "label": "Revenue",
+    "sub": "mostly tax",
+    "w": 280,
+    "tone": "mint"
+   },
+   "gov": {
+    "x": 500,
+    "y": 430,
+    "label": "Federal budget",
+    "sub": "one each year",
+    "w": 320,
+    "tone": "gold"
+   },
+   "spend": {
+    "x": 800,
+    "y": 120,
+    "label": "Spending",
+    "sub": "welfare, health, more",
+    "w": 300,
+    "tone": "red"
+   },
+   "bal": {
+    "x": 300,
+    "y": 680,
+    "label": "Surplus or deficit",
+    "w": 340,
+    "tone": "ink"
+   },
+   "myefo": {
+    "x": 780,
+    "y": 680,
+    "label": "MYEFO",
+    "sub": "mid-year update",
+    "w": 280,
+    "tone": "blue"
+   }
+  },
+  "edges": [
+   {
+    "id": "rg",
+    "from": "rev",
+    "to": "gov",
+    "label": "collected"
+   },
+   {
+    "id": "gs",
+    "from": "gov",
+    "to": "spend",
+    "label": "spent"
+   },
+   {
+    "id": "gb",
+    "from": "gov",
+    "to": "bal"
+   },
+   {
+    "id": "gm",
+    "from": "gov",
+    "to": "myefo",
+    "dashed": true
+   }
+  ],
+  "steps": [
+   {
+    "show": [
+     "gov"
+    ],
+    "focus": [
+     "gov"
+    ]
+   },
+   {
+    "show": [
+     "rev",
+     "rg"
+    ],
+    "flow": [
+     "rg"
+    ],
+    "focus": [
+     "rev",
+     "gov"
+    ],
+    "badge": "rev",
+    "badgeSide": "below"
+   },
+   {
+    "show": [
+     "spend",
+     "gs"
+    ],
+    "flow": [
+     "gs"
+    ],
+    "focus": [
+     "gov",
+     "spend"
+    ],
+    "badge": "spend",
+    "badgeSide": "below"
+   },
+   {
+    "show": [
+     "bal",
+     "myefo",
+     "gb",
+     "gm"
+    ],
+    "focus": [
+     "bal",
+     "myefo",
+     "gov"
+    ]
+   }
+  ]
  }
 }
